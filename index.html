@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Facebook Safe Text Censor Tool</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f9f9f9; }
+    textarea { width: 100%; height: 150px; padding: 10px; font-size: 16px; border-radius: 8px; }
+    button { margin-top: 12px; padding: 10px 20px; font-size: 16px; cursor: pointer; border-radius: 8px; background: #4CAF50; color: white; border: none; }
+    .output { margin-top: 20px; padding: 12px; background: #fff; border: 1px solid #ccc; min-height: 100px; border-radius: 8px; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h2>🔒 Facebook Safe Text Censor Tool</h2>
+  <p>যেকোনো লেখা লিখুন, টুল সেটাকে নিরাপদ করে দেবে:</p>
+  <textarea id="inputText"></textarea>
+  <br>
+  <button onclick="censor()">সেন্সর করুন</button>
+  
+  <h3>✅ সেন্সরকৃত লেখা:</h3>
+  <div class="output" id="outputText"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
